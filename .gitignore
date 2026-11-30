@@ -1,0 +1,23 @@
+# 构建输出与临时产物
+bin/
+obj/
+build/
+dist/
+*.exe
+*.dll
+*.pdb
+*.tmp
+*.log
+check-result.txt
+
+# 本地用户配置
+settings.json
+language.txt
+presets.txt
+
+# IDE 与本地编译脚本
+.vs/
+.vscode/
+*.user
+*.suo
+Build.cmd
